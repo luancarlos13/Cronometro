@@ -34,6 +34,6 @@ O principal objetivo deste projeto é praticar manipulação do DOM e lógica de
 
 ## 🖇️ Links
 
-Repositório: 
+Repositório: https://github.com/luancarlos13/Cronometro
 
-Deploy do Projeto: 
+Deploy do Projeto: https://luancarlos13.github.io/Cronometro/
